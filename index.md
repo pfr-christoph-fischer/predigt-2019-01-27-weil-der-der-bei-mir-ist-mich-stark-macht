@@ -10,7 +10,7 @@ summary: "\"Wir können alles. Außer Hochdeutsch.\", behaupten die Schwaben aug
 source: pfarrplaner
 source_id: "126@www.pfarrplaner.de"
 cover_alt: "Titelbild zur Predigt \"...weil der, der bei mir ist, mich stark macht\"."
-audio: audio.mp3
+audio: weil-der-der-bei-mir-ist-mich-stark-macht.mp3
 audio_duration: "12:11"
 legacy_id: 126
 events:
